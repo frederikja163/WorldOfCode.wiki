@@ -7,7 +7,7 @@ The mods of World of Code has two different states, the compiled mods, and the r
 These are the kinds of files that you can edit to make your mod, in order to get them you should put the mod compiler inside your mod folder and run it.
 
 ### Compiled mods
-These are the mods that World of Code can run, as of version *b 1.0* World of Code only supports loading one mod at a time, and the name of the said mod has to be "*vanilla.woc*"
+These are the mods that World of Code can run, as of version *b 1.0* World of Code only supports loading one mod at a time, and the name of the said mod has to be "*vanilla.woc*", these files should **never** be edited.
 
 ## Compiling
 The mods of World of Code can be compiled by opening the mod compiler and then typing `compile` in the opened console window. This will take all raw files of the opened directory and compile them into a "*unnamed.woc*" file, you can then rename this file to the name you want your mod to have.
